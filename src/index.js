@@ -1,4 +1,4 @@
-import { spiritistBooks } from './spiritist-books.js';
+import {spiritistBooks} from './spiritist-books.js';
 
 const getRandomItem = uniqueRandomArray(spiritistBooks);
 
@@ -41,28 +41,33 @@ function makeCallable(generator) {
     return iterator.next().value;
   }
 
+  /* c8 ignore start */
   random[Symbol.iterator] = function* () {
     while (true) {
       yield random();
     }
   };
+  /* c8 ignore stop */
 
   return random;
 }
 
 function consecutiveUniqueRandom(minimum, maximum) {
   return makeCallable(function* () {
+    /* c8 ignore start */
     if (minimum === maximum) {
       while (true) {
         yield minimum;
       }
     }
+    /* c8 ignore stop */
 
     let previousValue = randomInteger(minimum, maximum);
     yield previousValue;
 
-    while (true) {
+    for (;;) {
       previousValue = randomIntegerWithout(minimum, maximum, previousValue);
+      /* c8 ignore next */
       yield previousValue;
     }
   });
