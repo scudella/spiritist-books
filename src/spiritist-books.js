@@ -11280,10 +11280,10 @@ export const spiritistBooks = [
     index: 420,
     verified: true,
     originalCover:
-      'https://res.cloudinary.com/dzd9hs8by/image/upload/c_thumb,w_200,g_face/v1796738940/book-covers/messe-de-amor_d6vbbu.jpg',
+      'https://res.cloudinary.com/dzd9hs8by/image/upload/v1796738940/book-covers/messe-de-amor_d6vbbu.jpg',
   },
   {
-    title: 'Filigranas de Luz',
+    title: 'Filigranas de luz',
     authors: ['Divaldo Pereira Franco'],
     spiritualAuthors: ['Rabindranath Tagore'],
     yearPsychography: ['1963'],
@@ -11292,11 +11292,11 @@ export const spiritistBooks = [
     copyright: '1965',
     currentPublisher: 'LEAL',
     isbn10: ['8582660901'],
-    isbn13: ['978-8582660904', '9780221945229'],
+    isbn13: ['978-8582660904', '978-0221945229'],
     index: 421,
     verified: true,
     originalCover:
-      'https://res.cloudinary.com/dzd9hs8by/image/upload/c_thumb,w_200,g_face/v1796740369/book-covers/filigranas-de-luz_mtxkg5.png',
+      'https://res.cloudinary.com/dzd9hs8by/image/upload/v1796740369/book-covers/filigranas-de-luz_mtxkg5.png',
   },
   {
     title: 'Dimensões da verdade',
@@ -11308,14 +11308,14 @@ export const spiritistBooks = [
     copyright: '1965',
     currentPublisher: 'LEAL',
     isbn10: [],
-    isbn13: ['978-8582660423', '9788582661277'],
+    isbn13: ['978-8582660423', '978-8582661277'],
     index: 422,
     verified: true,
     originalCover:
-      'https://res.cloudinary.com/dzd9hs8by/image/upload/c_thumb,w_200,g_face/v1796739016/book-covers/dimensoes-da-verdade_mjyl5s.png',
+      'https://res.cloudinary.com/dzd9hs8by/image/upload/v1796739016/book-covers/dimensoes-da-verdade_mjyl5s.png',
   },
   {
-    title: 'Primícias do Reino',
+    title: 'Primícias do reino',
     originalTitle: 'As primícias do reino',
     authors: ['Divaldo Pereira Franco'],
     spiritualAuthors: ['Amélia Rodrigues'],
@@ -11329,7 +11329,7 @@ export const spiritistBooks = [
     index: 423,
     verified: true,
     originalCover:
-      'https://res.cloudinary.com/dzd9hs8by/image/upload/c_thumb,w_200,g_face/v1796739049/book-covers/primicias-do-reino_kxbk2y.png',
+      'https://res.cloudinary.com/dzd9hs8by/image/upload/v1796739049/book-covers/primicias-do-reino_kxbk2y.png',
   },
   {
     title: 'Espírito e vida',
@@ -11341,14 +11341,14 @@ export const spiritistBooks = [
     copyright: '1967',
     currentPublisher: 'LEAL',
     isbn10: ['8573471190'],
-    isbn13: ['9788582661451', '978-8573471199', '978-1947179172'],
+    isbn13: ['978-8582661451', '978-8573471199', '978-1947179172'],
     index: 424,
     verified: true,
     originalCover:
-      'https://res.cloudinary.com/dzd9hs8by/image/upload/c_thumb,w_200,g_face/v1796739088/book-covers/espirito-e-vida_sgo4yw.jpg',
+      'https://res.cloudinary.com/dzd9hs8by/image/upload/v1796739088/book-covers/espirito-e-vida_sgo4yw.jpg',
   },
   {
-    title: 'Crestomatia da Imortalidade',
+    title: 'Crestomatia da imortalidade',
     authors: ['Divaldo Pereira Franco'],
     spiritualAuthors: [
       'Léon Denis',
@@ -11380,7 +11380,7 @@ export const spiritistBooks = [
     index: 425,
     verified: true,
     originalCover:
-      'https://res.cloudinary.com/dzd9hs8by/image/upload/c_thumb,w_200,g_face/v1796739134/book-covers/crestomatia-da-imortalidade_rbgwq4.png',
+      'https://res.cloudinary.com/dzd9hs8by/image/upload/v1796739134/book-covers/crestomatia-da-imortalidade_rbgwq4.png',
   },
   {
     title: 'Nos bastidores da obsessão',
@@ -11399,13 +11399,13 @@ export const spiritistBooks = [
       'https://res.cloudinary.com/dzd9hs8by/image/upload/c_thumb,w_200,g_face/v1781290445/book-covers/nos-bastidores-da-obsessao_mulehs.jpg',
   },
   {
-    title: 'Sementeira da Fraternidade',
+    title: 'Sementeira da fraternidade',
     authors: ['Divaldo Pereira Franco'],
     spiritualAuthors: [
       'Vianna de Carvalho',
       'Francisco Spinelli',
       'Anália Franco',
-      'Manoel P. de Miranda',
+      'Manoel Philomeno de Miranda',
       'Marco Prisco',
       'M. Tapiranga',
       'Ignotus',
@@ -11430,13 +11430,13 @@ export const spiritistBooks = [
     index: 427,
     verified: true,
     originalCover:
-      'https://res.cloudinary.com/dzd9hs8by/image/upload/c_thumb,w_200,g_face/v1796740170/book-covers/sementeira-da-fraternidade_hdcr3b.png',
+      'https://res.cloudinary.com/dzd9hs8by/image/upload/v1796740170/book-covers/sementeira-da-fraternidade_hdcr3b.png',
   },
   {
     title: 'O vencedor',
     authors: ['Divaldo Pereira Franco'],
     spiritualAuthors: ['Amélia Rodrigues'],
-    yearPsychography: ['1965'],
+    yearPsychography: ['1994'],
     originalPublisher: 'LEAL',
     publishedYear: '1994',
     copyright: '1994',
@@ -11446,10 +11446,10 @@ export const spiritistBooks = [
     index: 428,
     verified: true,
     originalCover:
-      'https://res.cloudinary.com/dzd9hs8by/image/upload/c_thumb,w_200,g_face/v1796740657/book-covers/o-vencedor_yayzhr.jpg',
+      'https://res.cloudinary.com/dzd9hs8by/image/upload/v1796740657/book-covers/o-vencedor_yayzhr.jpg',
   },
   {
-    title: 'A Mensagem do Amor Imortal',
+    title: 'A mensagem do amor imortal',
     authors: ['Divaldo Pereira Franco'],
     spiritualAuthors: ['Amélia Rodrigues'],
     yearPsychography: ['2008'],
@@ -11462,7 +11462,7 @@ export const spiritistBooks = [
     index: 429,
     verified: true,
     originalCover:
-      'https://res.cloudinary.com/dzd9hs8by/image/upload/c_thumb,w_200,g_face/v1796740718/book-covers/a-mensagem-do-amor-imortal_bmpixw.jpg',
+      'https://res.cloudinary.com/dzd9hs8by/image/upload/v1796740718/book-covers/a-mensagem-do-amor-imortal_bmpixw.jpg',
   },
   {
     title: 'The world of the Spirit',
